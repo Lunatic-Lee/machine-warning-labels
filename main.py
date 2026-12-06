@@ -14,6 +14,8 @@ ENTRY = (
     "the tabs never did."
 )
 
+assert "\n" not in ENTRY and "\r" not in ENTRY and 1 <= len(ENTRY) <= 200
+
 
 def main():
     print(ENTRY)
